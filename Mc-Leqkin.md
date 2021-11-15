@@ -1,0 +1,3 @@
+# Story Brief
+Black, lower class, and born on the outskirts of Lagos de Maio, Mc Leqkin is the protagonist's childhood friend, and they consider each other as brothers. He doesn't care about politics or the U.S.A.R. government. The only thing that matters to him is expressing himself and following his dream of becoming a great icon of favela funk.
+Even with the depressing situation that society is in, Mc Leqkin never lets himself be shaken and he does everything to keep his spirits up and not let himself get depressed. The protagonist has always been a great friend to Mc Leqkin, but their new job could push that old friendship away at a time when Leqkin may need it most.
