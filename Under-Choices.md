@@ -1,4 +1,4 @@
-Welcome to the UnderChoices wiki!
+The purpose of the project is to create a play experience that educates players about the dangers of doom scrolling using paradoxical psychology (i.e., we demonstrate what should not be done to convey our message). Specifically, we focus on how the Brazilian government exploits the doom scrolling habits of its citizens to manipulate the spread of information across social media for nefarious purposes.
 # Core Game Pillars
 ## Education
 Every aspect of the game's design must serve to educate the player on the dangers of doom scrolling. Thus, every design decision must be supported by research, and any design decision that does not satisfy this pillar should be excluded.
